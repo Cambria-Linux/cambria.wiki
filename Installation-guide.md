@@ -87,6 +87,31 @@ You can also search on the net as this part needs expansions.
 
 Every other install steps are pretty straight forward so they don't need explications.
 
+### Manual mode
+
+#### Stage selection
+
+There is only one stage per ISO, so just select it.
+
+#### Disk selection
+
+Select the disk you want Cambria to be install on. You will be asked to partition it using `cfdisk`.
+
+#### Disk partitioning
+
+We recommand this layout:
+```
+sda    n:0    0  <disk size>   0 disk 
+├─sda1 n:1    0  256M          0 part /boot/efi
+├─sda2 n:2    0  <swap size>   0 part [SWAP]
+└─sda3 n:3    0  <left space>  0 part /
+```
+Feel free to modify it **BUT** those 3 parts are needed.
+
+#### Everything else
+
+Every other install steps are pretty straight forward so they don't need explications.
+
 ## Reboot to Cambria
 
 Reboot by entering `r` and pressing `[Enter]`.
