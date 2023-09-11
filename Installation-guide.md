@@ -58,11 +58,11 @@ You can now choose between auto, and manual mode. The automatic mode only do the
 
 ### Automatic mode
 
-### Stage selection
+#### Stage selection
 
 There is only one stage per ISO, so just select it.
 
-### Disk selection
+#### Disk selection
 
 Select the disk you want Cambria to be install on. The automatic partitioning modify it like that:
 ```
@@ -72,7 +72,7 @@ sda    n:0    0  <disk size>   0 disk
 └─sda3 n:3    0  <left space>  0 part /
 ```
 
-#### SWAP size guide
+##### SWAP size guide
 
 > Note: This part of the guide need improvements (more details, etc). Feel free to modify it, and send us a request to improve this guide.
 
@@ -83,7 +83,7 @@ total swap = CPU threads - total RAM    Only if the result is positive
 
 You can also search on the net as this part needs expansions.
 
-### Everything else
+#### Everything else
 
 Every other install steps are pretty straight forward so they don't need explications.
 
