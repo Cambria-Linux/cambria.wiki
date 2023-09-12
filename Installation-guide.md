@@ -105,7 +105,7 @@ Feel free to modify it **BUT** those 3 parts are needed.
 
 #### Everything else
 
-Every other install steps are pretty straight forward so they don't need explications.
+Every other install steps are pretty straight forward so they don't need explanations.
 
 ## Reboot to Cambria
 
