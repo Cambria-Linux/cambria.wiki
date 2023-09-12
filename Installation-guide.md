@@ -26,7 +26,7 @@ Choose the wanted desktop environment as well as the wanted version, and downloa
 
 #### On Windows
 
-> Note: This part of the guide need improvements (pictures, more details, etc). Feel free to modify it, and send us a request to improve this guide.
+> Note: This part of the guide needs improvements (pictures, more details, etc). Feel free to modify it, and send us a request to improve this guide.
 
 1. Download [Rufus](https://rufus.ie). Rufus is a free and open-source app to create bootable USB drives easily.
 2. Open it and select your USB stick.
