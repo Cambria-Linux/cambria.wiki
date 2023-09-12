@@ -88,10 +88,6 @@ Every other install steps are pretty straight forward so they don't need explica
 
 ### Manual mode
 
-#### Stage selection
-
-There is only one stage per ISO, so just select it.
-
 #### Disk selection
 
 Select the disk you want Cambria to be install on. You will be asked to partition it using `cfdisk`.
