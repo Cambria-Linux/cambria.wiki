@@ -49,7 +49,7 @@ Replace `path/to/iso/path/isoname.iso` with the path to your `.iso` (usually `~/
 
 ## Boot on the USB stick
 
-You should now reboot your computer, and access the boot entry selector (usually with F12 or ESC, but it depend on your mother board manufacturer) to boot into the USB stick.
+You should now reboot your computer, and access the boot entry selector (usually with F12 or ESC, but it depends on your mother board manufacturer) to boot into the USB stick.
 
 ## Installing the system
 
