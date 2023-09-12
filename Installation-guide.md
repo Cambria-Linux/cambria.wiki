@@ -7,7 +7,6 @@ You will need the following for an hard install:
 - **Knowledge on how to use Gentoo. This is NOT Gentoo made easy, BUT Gentoo's installation process made easy!!**
 - A USB stick of at least 4 Gib
 - A disk that you can use and modify as needed (that doesn't contain important data)
-- An ethernet connection
 - 50 Gib of free disk space
 - 8 Gib of RAM for Gentoo's compilation (SWAP needed)
 - A powerful CPU that handle Gentoo's compilation without taking decades to install/upgrade software (any modern CPU with more than 4 CPU cores will make it)
