@@ -117,6 +117,6 @@ Well done, you have now installed Gentoo in +/-10 min!
 
 ## What to do next?
 
-- Configure your install using [cambria-center]()
+- Configure your install using [cambria-center](https://github.com/Cambria-Linux/cambria/wiki/Cambria-Center)
 - Configure things needed through Gentoo's [Wiki](https://wiki.gentoo.org/wiki/Main_Page)
 - Contribute to this guide or other Cambria related stuff ?
