@@ -8,7 +8,7 @@ Cambria Linux is a fast and easy installer for Gentoo. The project aims to be a 
 
 Our idea is the same as Orchid's one: we want to deliver a fast and efficient install of Gentoo, with a pre-installed DE, some home-made tools and some apps corresponding to the user's needs.
 
-**Important note: Cambria is NOT for beginners users as is it a "vanilla" Gentoo inside! So you will need to learn who to use and maintain Gentoo Linux before using this distribution.**
+**Important note: Cambria is NOT for beginners users as it is a "vanilla" Gentoo inside! So you will need to learn who to use and maintain Gentoo Linux before using this distribution.**
 
 Cambria's characteristics:
 
