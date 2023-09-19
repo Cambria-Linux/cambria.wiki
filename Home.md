@@ -16,7 +16,7 @@ Cambria's characteristics:
 
 - We mostly focus on advanced users, even if our tools are here to make the install and maintenance of the distro easier than Gentoo.
 
-- All Gentoo packages are available.
+- All Gentoo packages are available and FLATPAK support is enable by default.
 
 - By default, the kernel is the gentoo-kernel-bin, which follows the LTS channel of Linux. Other kernels will be proposed after the install.
 
